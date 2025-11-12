@@ -6,7 +6,10 @@
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "start:scraper": "node src/indexScraper.js",
+    "dev": "node --watch src/index.js",
+    "dev:scraper": "node --watch src/indexScraper.js",
+    "install-browser": "npx playwright install chromium"
   },
   "keywords": [
     "twitter",
@@ -22,6 +25,7 @@
     "node-telegram-bot-api": "^0.64.0",
     "discord.js": "^14.14.1",
     "dotenv": "^16.3.1",
-    "axios": "^1.6.2"
+    "axios": "^1.6.2",
+    "playwright": "^1.40.1"
   }
 }
