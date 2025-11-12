@@ -1,0 +1,27 @@
+{
+  "name": "twitter-telegram-translator",
+  "version": "1.0.0",
+  "description": "Monitor Twitter accounts and forward translated tweets to Telegram/Discord",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "twitter",
+    "telegram",
+    "discord",
+    "translator",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "twitter-api-v2": "^1.15.2",
+    "node-telegram-bot-api": "^0.64.0",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2"
+  }
+}
